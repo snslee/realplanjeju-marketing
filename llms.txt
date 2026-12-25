@@ -47,14 +47,14 @@
   - 네이버 플레이스 관리 대행은 무엇을 맡기는 일인가요: https://marketing.realplanjeju.com/insight/place-management/
   - SEO 검색엔진최적화 대행사 계약서에 없으면 다투는 5가지(작업 범위 · 월 산출물 · 접근 권한 · 소유권 · 중도 해지): https://marketing.realplanjeju.com/insight/seo-service/
   - AEO·GEO는 무엇이고 SEO와 어떻게 다른가요: https://marketing.realplanjeju.com/insight/aeo-geo/
-  - AI 마케팅 교육, 기관은 어떻게 설계하나요: https://marketing.realplanjeju.com/insight/ai-marketing-education/
+  - AI 마케팅 교육, 홍보·마케팅 담당자는 무엇을 만들어 나가나(2시간 시연 · 4시간 결과물 1개 · 4~8차시 업무 적용 · 실습 환경 준비 · 성과 확인법): https://marketing.realplanjeju.com/insight/ai-marketing-education/
   - 공공기관 챗GPT 실무 교육은 몇 시간에 무엇을 하나요: https://marketing.realplanjeju.com/insight/chatgpt-training/
   - 블로그 마케팅 교육, 소상공인에게 무엇부터 가르치나요: https://marketing.realplanjeju.com/insight/blog-marketing-education/
-  - 마케팅 강사 섭외, 기관은 무엇을 기준으로 고르나요: https://marketing.realplanjeju.com/insight/marketing-lecturer/
-  - 공공기관 마케팅 강사는 어떤 기준으로 섭외하나요: https://marketing.realplanjeju.com/insight/lecturer-selection-standard/
-  - 관광사업체 마케팅 컨설팅은 무엇을 진단하나요: https://marketing.realplanjeju.com/insight/tourism-marketing-consulting/
+  - 마케팅 강사를 섭외하기 전, 기관은 어떤 서류와 강의안을 확인하나(서류 4가지 · 강의안 검토 4가지 · 강의 유형별 시간 · 강사료·원천징수): https://marketing.realplanjeju.com/insight/marketing-lecturer/
+  - 강사 섭외, 공공기관과 기업은 어떤 기준으로 고르나(프로필·강의 이력·커리큘럼 · 강사료 지급기준과 섭외 비용 · 요청 4단계 · 시간대별 구성): https://marketing.realplanjeju.com/insight/lecturer-selection-standard/
+  - 소상공인 마케팅 컨설팅, 수행기관은 무엇을 진단하고 어떤 순서로 바꾸나(유입 경로·첫 화면·문의 수단·응답 속도·재방문 5가지 · 업종별 비교표 · 지원사업 신청부터 결과 보고까지): https://marketing.realplanjeju.com/insight/tourism-marketing-consulting/
   - SNS 홍보영상은 몇 초로 만들고 무엇부터 준비하나(15·30·60초 길이별 용도 · 세로 규격 · 기관·제작사 역할 · 광고 표시): https://marketing.realplanjeju.com/insight/sns-promo-video/
-  - 생성형 AI 교육은 누구에게 무엇부터 가르치나(대상별 시간·실습 과제 · AX 업무 전환 교육과의 차이 · 보안 기준): https://marketing.realplanjeju.com/insight/generative-ai-training/
+  - AI 활용 교육(생성형 AI 교육), 기업·기관은 대상별로 무엇부터 가르치나(전 직원 입문 2시간 · 부서별 실습 4~8시간 · 대상별 과정 5가지 · AX 교육과의 차이 · 교육 전 보안 기준): https://marketing.realplanjeju.com/insight/generative-ai-training/
   - 인스타 광고 비용, 하루 1만 원이면 충분한가(결과 1건 금액 × 50 ÷ 7 · 1,400원이면 1만 원 · 3,000원이면 약 2만 1천 원 · 7일 학습 단계): https://marketing.realplanjeju.com/insight/instagram-ad-budget/
   - 사장님 대상 인스타그램 강의는 몇 시간에 무엇을 배우나(2·4·8·12시간 과정 · 계정·사진·릴스·광고 4단계 · 프로페셔널 계정): https://marketing.realplanjeju.com/insight/instagram-lecture/
   - 바이럴 마케팅 대행 맡기기 전 무엇을 확인하나(카페·체험단·인플루언서 범위 · 제목·첫 부분 광고·협찬 표시 · 견적 비교 5가지 · 결과 보고서): https://marketing.realplanjeju.com/insight/viral-marketing/
